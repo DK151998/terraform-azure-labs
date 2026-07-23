@@ -1,0 +1,4 @@
+environment = "dev"
+location    = "centralindia"
+owner       = "dinesh"
+project     = "tfday2"
